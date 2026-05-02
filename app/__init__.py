@@ -1,0 +1,1 @@
+"""Desert classifier web app."""

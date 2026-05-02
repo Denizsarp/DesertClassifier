@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tatlı Sınıflandırıcı</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>Tatlı Sınıflandırıcı</h1>
+      <p class="sub">Baklava, cannoli, cupcake veya donut — bir JPG yükleyin, tahmini görün.</p>
+    </header>
+
+    <section class="card">
+      <label class="drop" id="dropZone">
+        <input type="file" id="fileInput" accept="image/jpeg,image/jpg,image/png" hidden />
+        <span class="drop-icon" aria-hidden="true">↑</span>
+        <span class="drop-text">Dosyayı sürükleyin veya seçmek için tıklayın</span>
+        <span class="drop-hint">JPG veya PNG · en fazla 8 MB</span>
+      </label>
+
+      <div id="previewWrap" class="preview-wrap hidden">
+        <img id="preview" alt="Önizleme" />
+      </div>
+
+      <p id="error" class="error hidden" role="alert"></p>
+
+      <div id="loading" class="loading hidden">Tahmin yapılıyor…</div>
+
+      <div id="result" class="result hidden">
+        <h2>Sonuç</h2>
+        <p class="top-pick"><span id="topLabel"></span> <span class="pct" id="topPct"></span></p>
+        <ul id="bars" class="bars"></ul>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <small>Desert101 CNN · yerel model</small>
+    </footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

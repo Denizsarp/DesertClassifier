@@ -1,0 +1,9 @@
+pyproject.toml
+app/__init__.py
+app/main.py
+app/model.py
+desertclassifier.egg-info/PKG-INFO
+desertclassifier.egg-info/SOURCES.txt
+desertclassifier.egg-info/dependency_links.txt
+desertclassifier.egg-info/requires.txt
+desertclassifier.egg-info/top_level.txt
