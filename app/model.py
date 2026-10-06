@@ -70,10 +70,11 @@ class DesertClassifier(nn.Module):
         )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        x = self.conv_block_1(x)
-        x = self.conv_block_2(x)
-        x = self.classifier_layer(x)
-        return x
+        return self.classifier_layer(self.conv_block_2(self.conv_block_1(x)))
+        #x = self.conv_block_1(x)
+        #x = self.conv_block_2(x)
+        #x = self.classifier_layer(x)
+        #return x
 
 
 def build_model(num_classes: int = 4) -> DesertClassifier:
